@@ -1,0 +1,40 @@
+<h2>Redundancy Configuration</h2>
+<div class="node-grid">
+    <div class="node-card active" id="bt1Card">
+        <h3>🖥️ BT1 (Primary Node)</h3>
+        <span class="status active" id="bt1Status">ACTIVE - PRIMARY</span>
+        <div class="node-info"><strong>Priority:</strong> High (100)</div>
+        <div class="node-info"><strong>Status:</strong> <span id="bt1State">Running</span></div>
+        <div class="node-info"><strong>CPU:</strong> <span id="bt1Cpu">25</span>%</div>
+        <div class="node-info"><strong>Memory:</strong> <span id="bt1Mem">50</span>%</div>
+    </div>
+
+    <div class="node-card" id="bt2Card">
+        <h3>🖥️ BT2 (Backup Node)</h3>
+        <span class="status standby" id="bt2Status">STANDBY - READY</span>
+        <div class="node-info"><strong>Priority:</strong> Medium (50)</div>
+        <div class="node-info"><strong>Status:</strong> <span id="bt2State">Ready</span></div>
+        <div class="node-info"><strong>CPU:</strong> <span id="bt2Cpu">15</span>%</div>
+        <div class="node-info"><strong>Memory:</strong> <span id="bt2Mem">45</span>%</div>
+    </div>
+</div>
+
+<h2 style="margin-top: 30px;">Redundancy Metrics</h2>
+<div class="info-grid">
+    <div class="info-box">
+        <h4>Failover Time</h4>
+        <div class="value" style="color: #10b981;">< 60s</div>
+    </div>
+    <div class="info-box">
+        <h4>Data Sync</h4>
+        <div class="value">Real-time</div>
+    </div>
+    <div class="info-box">
+        <h4>Availability</h4>
+        <div class="value">100%</div>
+    </div>
+    <div class="info-box">
+        <h4>Uptime</h4>
+        <div class="value">99.94%</div>
+    </div>
+</div>

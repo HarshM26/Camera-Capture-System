@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"="width=device-width, initial-scale=1.0">
+    <title> DRS Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="logo"> DRS System</div>
+            <nav>
+                <div class="nav-item active" data-page="live-feed">
+                    <span>🔹</span> Live Feed
+                </div>
+                <div class="nav-item" data-page="node-status">
+                    <span>🖥️</span> Node Status
+                </div>
+                <div class="nav-item" data-page="performance">
+                    <span>📊</span> Performance
+                </div>
+                <div class="nav-item" data-page="failover">
+                    <span>🔄</span> Failover History
+                </div>
+                <div class="nav-item" data-page="details">
+                    <span>⚙️</span> System Details
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="header">
+                <h1>Camera System Dashboard</h1>
+                <p>High-Availability Camera Capture & Monitoring</p>
+            </div>
+
+            <div id="alertBox" class="alert">
+                <strong>✅ HEALTHY:</strong> <span id="alertMessage">All systems operational</span>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Active Node</h3>
+                    <div class="value" id="activeNode">Loading...</div>
+                    <span class="badge success">● PRIMARY</span>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Frames</h3>
+                    <div class="value" id="totalFrames">0</div>
+                    <div class="subtitle">Rate: <span id="captureRate">0.0</span> fps</div>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Last Capture</h3>
+                    <div class="value" id="lastCapture">--:--:--</div>
+                    <div class="subtitle"><span id="timeSince">0</span>s ago</div>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Disk Usage</h3>
+                    <div class="value"><span id="diskPercent">0</span>%</div>
+                    <div class="subtitle"><span id="diskUsed">0</span> / <span id="diskTotal">500</span> GB</div>
+                </div>
+            </div>
+
+            <div id="contentArea" class="content-panel"></div>
+        </main>
+    </div>
+
+    <script src="js/state.js"></script>
+    <script src="js/ui-updates.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
